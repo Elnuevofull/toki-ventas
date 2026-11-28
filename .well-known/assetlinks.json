@@ -1,0 +1,8 @@
+[{
+      "relation": ["delegate_permission/common.handle_all_urls"],
+      "target": {
+        "namespace": "android_app",
+        "package_name": "app.netlify.toki_ventas.twa",
+        "sha256_cert_fingerprints": ["76:58:F7:F5:13:32:46:37:61:82:7F:E6:9B:72:3D:49:05:19:2A:5D:72:7A:F7:7D:15:ED:CE:52:D8:A1:F4:05"]
+      }
+    }]
